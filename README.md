@@ -1,2 +1,2 @@
-# PRJ-Ballest-Santamar-a
+# PRJ-Balleste-Santamaria
 Projecte informàtica GATE
